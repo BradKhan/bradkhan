@@ -3,13 +3,15 @@
 ## Canonical identity
 
 **Brad Khan**
-**Systems Entrepreneur · Technologist · Philosopher**
+**Social Entrepreneur · Technologist · Strategic Advisor**
 
 These are three complementary descriptions, not overlapping job titles.
 
-- **Systems Entrepreneur:** Builds ventures, networks, capabilities, and models of organization. The focus is not confined to one company or software category.
-- **Technologist:** Has direct experience leading and building technology, engineering teams, software products, data systems, and AI applications.
-- **Philosopher:** Brings a sustained interest in epistemology, power, political economy, human agency, and the social consequences of technological systems.
+- **Social Entrepreneur** builds ventures that expand human agency through ownership and access to essential technology.
+- **Technologist** leads product and engineering teams and builds software, including AI systems.
+- **Strategic Advisor** helps founders, investors, and institutions evaluate technology, govern AI, and build new ventures.
+
+Philosophy and sociology inform the work on knowledge, power, and collective judgment.
 
 Do not change, compound, repeat, or invent professional titles based on uncertain voice transcription or assistant interpretation. All public surfaces must use the approved three-part identity unless the user explicitly changes it.
 
@@ -17,7 +19,7 @@ Do not change, compound, repeat, or invent professional titles based on uncertai
 
 **Build the world you would rather live in.**
 **Technology should increase human agency.**
-**Tech × Society × Renaissance.** (GitHub banner theme)
+**Human agency, at every scale.**
 
 These express a direction, not a demand that every page repeat both phrases.
 
@@ -49,7 +51,7 @@ Typographic, distinctive, restrained, editorial. Prioritize hierarchy and readab
 
 One idea in the hero. Avoid ornamental circuitry, fake dashboards, surveillance eyes, terminal costume, meaningless geometric flourishes, vanity badges, and generic AI website styling.
 
-The GitHub banner is an intentionally restrained typographic composition featuring **Brad Khan**, **Tech × Society × Renaissance**, **Human agency, at every scale**, and **bradkhan.com**. Display typography uses **Inter Display Black** with the human-agency line in **EB Garamond Italic**. No decorative rules, abstract technical ornaments, arbitrary lines, or inaccessible low-contrast type. Its source is `assets/bradkhan-editorial-20261101-v3.svg`. Professional roles stay directly beneath the image. The standalone SVG relies on client font availability; a raster preview was also reviewed before publication. Live cross-device GitHub acceptance remains a separate gate.
+The GitHub profile opens with Brad’s name and professional roles. Keep project descriptions concise and installation details collapsed. The linked inquiry page pairs the black-and-white portrait in `assets/brad-khan.webp` with the central research question.
 
 Validate the actual GitHub rendering on desktop and mobile in both light and dark environments before marking the visual review complete.
 

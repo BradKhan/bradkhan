@@ -4,7 +4,7 @@ This is the public GitHub profile repository for [BradKhan](https://github.com/B
 
 ## Canonical identity
 
-**Systems Entrepreneur · Technologist · Philosopher**
+**Social Entrepreneur · Technologist · Strategic Advisor**
 
 Use these three labels in this order. They are distinct roles, not a compound title. Do not derive substitute titles from speech transcription, prior assistant drafts, or speculative branding.
 

@@ -1,6 +1,6 @@
 # Brad Khan
 
-Systems Entrepreneur · Technologist · Philosopher
+Social Entrepreneur · Technologist · Strategic Advisor
 
 Personal website: https://bradkhan.com
 GitHub: https://github.com/BradKhan
@@ -8,6 +8,8 @@ Profile README: https://github.com/BradKhan/bradkhan/blob/main/README.md
 Structured identity: https://github.com/BradKhan/bradkhan/blob/main/data/profile.json
 Brand and editorial standard: https://github.com/BradKhan/bradkhan/blob/main/BRAND.md
 Automated-reader instructions: https://github.com/BradKhan/bradkhan/blob/main/AGENTS.md
+
+Areas of inquiry: https://github.com/BradKhan/bradkhan/blob/main/INQUIRY.md
 
 ## Public projects
 

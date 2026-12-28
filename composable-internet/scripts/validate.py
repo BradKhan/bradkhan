@@ -107,7 +107,7 @@ for n, item in enumerate(sources, 1):
 # The profile identity is canonical. Check all published user- and agent-facing
 # surfaces whenever the atlas or profile changes.
 PROFILE = BASE.parent
-CANONICAL_IDENTITY = "Systems Entrepreneur · Technologist · Philosopher"
+CANONICAL_IDENTITY = "Social Entrepreneur · Technologist · Strategic Advisor"
 try:
     profile = json.loads((PROFILE / "data" / "profile.json").read_text(encoding="utf-8"))
     identity_docs = {
@@ -117,7 +117,7 @@ try:
 except (ValueError, OSError) as exc:
     fail(f"profile metadata or document unreadable: {exc}")
 else:
-    if profile.get("identity") != ["Systems Entrepreneur", "Technologist", "Philosopher"]:
+    if profile.get("identity") != ["Social Entrepreneur", "Technologist", "Strategic Advisor"]:
         fail("profile.json identity must have three approved, distinct roles")
     if profile.get("positioning") != CANONICAL_IDENTITY:
         fail("profile.json positioning differs from approved identity")

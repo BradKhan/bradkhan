@@ -4,17 +4,18 @@
   "github": "https://github.com/BradKhan",
   "website": "https://bradkhan.com",
   "identity": [
-    "Systems Entrepreneur",
+    "Social Entrepreneur",
     "Technologist",
-    "Philosopher"
+    "Strategic Advisor"
   ],
   "focus": [
-    "human agency",
-    "independent technology and anti-surveillance",
-    "user-controlled AI, personal data and interoperability",
-    "venture architecture and product leadership",
-    "open-source software recomposition",
-    "collective capacity"
+    "human agency and institutional power",
+    "AI governance and technology strategy",
+    "social entrepreneurship and venture development",
+    "social cybersecurity and collective judgment",
+    "machine intelligence and knowledge ownership",
+    "political economy and sovereignty",
+    "open-source software"
   ],
   "public_projects": [
     {
@@ -63,7 +64,7 @@
     }
   ],
   "agent_entry": "https://github.com/BradKhan/bradkhan/blob/main/AGENTS.md",
-  "updated": "2026-11-01",
+  "updated": "2026-12-28",
   "claim_policy": "Distinguish implemented software from concepts; verify upstream project docs before repeating capability claims.",
   "research_atlas": {
     "title": "The Composable Internet",
@@ -78,6 +79,6 @@
     "indexed_source_repositories": 33,
     "index_disclaimer": "GitHub tree-verified file paths; not individual code, licensing or runtime audits"
   },
-  "primary_identity": "Systems Entrepreneur",
-  "positioning": "Systems Entrepreneur · Technologist · Philosopher"
+  "primary_identity": "Social Entrepreneur",
+  "positioning": "Social Entrepreneur · Technologist · Strategic Advisor"
 }
