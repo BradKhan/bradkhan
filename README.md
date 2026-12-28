@@ -8,7 +8,7 @@ I studied philosophy and sociology before starting my first technology company i
 
 Suppose your team spends a decade teaching an AI system the finer points of your business. On the day you change providers, how much of that decade can you take with you?
 
-[Areas of inquiry](https://github.com/BradKhan/bradkhan/blob/main/INQUIRY.md) · [Selected work](#selected-public-projects) · [Writing](https://bradkhan.com/) · [LinkedIn](https://www.linkedin.com/in/bradkhan/)
+[Professional profile](https://bradkhan.github.io/bradkhan/) · [CV](https://bradkhan.github.io/bradkhan/#cv) · [Areas of inquiry](https://github.com/BradKhan/bradkhan/blob/main/INQUIRY.md) · [Selected work](#selected-public-projects) · [Writing](https://bradkhan.com/) · [LinkedIn](https://www.linkedin.com/in/bradkhan/)
 
 ## Selected public projects
 
