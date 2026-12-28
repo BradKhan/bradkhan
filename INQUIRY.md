@@ -30,12 +30,4 @@ How do credit, ownership, and public procurement determine which industries can 
 
 Can a business prosper by making its customers less dependent on it? What forms of ownership let communities share capital and expertise while retaining control of what they build?
 
-## A study I’d like to run
-
-Imagine five newspapers, a minister, and an AI assistant all agree. It sounds like seven independent judgments. Then you find the one study they all relied on.
-
-I’d give several AI systems the same set of reports, first without their source histories and then with them. I’d check whether each system identifies the common source, preserves credible dissent, and revises its account when the original study is corrected.
-
-The question for institutions is how much confidence to place in apparent agreement when the evidence travels through systems they don’t control.
-
 [Selected projects](https://github.com/BradKhan#selected-public-projects) · [Personal site](https://bradkhan.com/)

@@ -13,7 +13,7 @@ Suppose your team spends a decade teaching an AI system the finer points of your
 ## Selected public projects
 
 **[Open Agent Software System](https://github.com/BradKhan/open-ASS)**  
-Open-source tools for teams building software with AI agents. A shared record of the original request, decisions, and tests lets a reviewer check what survived the handoff from one agent to the next.
+An open-source development system for building software with AI agents. It gives a team a shared way to define a product, design it, write and test the code, and release it.
 
 **[Venture Studio Framework](https://github.com/BradKhan/Khan-AIOS-Venture-Studio-MVP-Framework)**  
 A reusable template for taking a venture from customer research to a first release. Each product decision can be traced back to the assumption behind it.
